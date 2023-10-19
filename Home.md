@@ -1,8 +1,6 @@
 Intro
 
-Planned in 3 hours at 12am 10/15/2023
 
-Creating a project related to the job posting for a Backend Software Engineer position at Datawarehouse.io can be a great way to demonstrate your skills and experience to potential employers.
 
 **Day 1: Project Planning and Environment Setup (3 hours)**
 
